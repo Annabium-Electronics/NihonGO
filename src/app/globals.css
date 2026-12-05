@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { --background: 0 0% 100%; --foreground: 224 40% 8%; --card: 0 0% 100%; --muted: 220 14% 95%; --muted-foreground: 220 9% 38%; --border: 220 13% 87%; --primary: 243 75% 55%; --primary-foreground: 0 0% 100%; --accent: 220 14% 93%; --destructive: 0 72% 45%; --ring: 243 75% 55%; }
+  .dark { --background: 224 20% 7%; --foreground: 210 20% 96%; --card: 224 18% 10%; --muted: 224 14% 15%; --muted-foreground: 215 14% 68%; --border: 224 12% 21%; --primary: 243 90% 74%; --primary-foreground: 224 30% 8%; --accent: 224 14% 18%; --destructive: 0 72% 62%; --ring: 243 90% 74%; }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased; font-family: system-ui, 'Segoe UI', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+  ruby rt { font-size: 0.55em; }
+}
+.ar { font-family: 'Noto Naskh Arabic', 'Amiri', 'Traditional Arabic', 'Segoe UI', serif; line-height: 2; }
